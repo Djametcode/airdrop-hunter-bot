@@ -1,0 +1,39 @@
+{
+  "name": "airdrop-hunter-bot",
+  "version": "1.0.0",
+  "description": "AI-powered autonomous airdrop hunting and claiming bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "scan": "node dist/scanner.js",
+    "claim": "node dist/executor.js",
+    "auto": "node dist/auto.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "airdrop",
+    "crypto",
+    "web3",
+    "automation",
+    "ai",
+    "mimo"
+  ],
+  "author": "Cimeng",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "@solana/web3.js": "^1.95.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "playwright": "^1.45.0",
+    "telegraf": "^4.16.0",
+    "better-sqlite3": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "typescript": "^5.5.0",
+    "ts-node": "^10.9.0"
+  }
+}
